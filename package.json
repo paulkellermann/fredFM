@@ -1,0 +1,22 @@
+{
+  "name": "fredfm",
+  "version": "1.0.0",
+  "description": "Music Bot for Fred Again’s Discord",
+  "private": true,
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node --env-file-if-exists=.env dist/index.js"
+  },
+  "packageManager": "pnpm@12.23.0",
+  "dependencies": {
+    "@discordjs/voice": "^0.19.2",
+    "discord.js": "^14.28.1",
+    "opusscript": "0.0.8",
+    "soundcloud.ts": "^0.7.4"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}
